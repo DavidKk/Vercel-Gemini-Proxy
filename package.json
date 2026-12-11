@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
-    "@commitlint/config-conventional": "^19.2.2",
+    "@commitlint/config-conventional": "^21.3.0",
     "@jest/types": "^29.6.3",
     "@playwright/test": "^1.65.2",
     "@types/chalk": "^2.2.0",
