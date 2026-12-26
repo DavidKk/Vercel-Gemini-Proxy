@@ -5,7 +5,7 @@ import path from 'path'
 import { pathsToModuleNameMapper } from 'ts-jest'
 import type { CompilerOptions } from 'typescript'
 
-const tsconfigFile = path.join(__dirname, './tsconfig.json')
+const tsconfigFile = path.join(process.cwd(), './tsconfig.json')
 const tsconfigContent = fs.readFileSync(tsconfigFile, 'utf-8')
 const { compilerOptions } = JSON5.parse<{ compilerOptions: CompilerOptions }>(tsconfigContent)
 const tsconfigPaths = compilerOptions.paths!
